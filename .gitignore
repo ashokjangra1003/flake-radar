@@ -1,0 +1,8 @@
+/flake-radar
+/flake-radar.exe
+*.test
+coverage.out
+.env*
+.DS_Store
+.idea/
+.vscode/

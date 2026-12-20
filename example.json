@@ -1,0 +1,14 @@
+{
+  "events": [
+    {
+      "package": "api",
+      "test": "TestRetry",
+      "action": "fail"
+    },
+    {
+      "package": "api",
+      "test": "TestRetry",
+      "action": "pass"
+    }
+  ]
+}
